@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Avi Jakhmola</title>
+  <meta name="description" content="Avi Jakhmola — PhD candidate at Chalmers University of Technology working on energy transitions and technology growth.">
+  <style>
+    :root {
+      --ink: #141414;
+      --muted: #8a8a8a;
+      --rule: #ececec;
+      --uline: #cccccc;   /* faint grey underline */
+      --bg: #ffffff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --ink:#ededed; --muted:#8f8f8f; --rule:#2a2a2a; --uline:#4a4a4a; --bg:#0f0f0f; }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font: 18px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    main {
+      max-width: 600px;
+      margin: 16vh auto 8vh;   /* centered on small screens */
+      padding: 0 24px;
+    }
+    @media (min-width: 900px) {
+      main { margin-left: 22vw; margin-right: auto; }  /* a bit left of center */
+    }
+    h1 {
+      font-size: 1.35rem;
+      font-weight: 700;
+      margin: 0 0 .1em;
+    }
+    .tagline { color: var(--muted); font-size: 1.05rem; margin: 0 0 1.9em; }
+    p.bio { font-size: 1.15rem; line-height: 1.55; margin: 0 0 1em; }
+
+    /* Selected publications */
+    .pubs { margin-top: 2.6em; }
+    .pubs h2 {
+      font-size: .8rem;
+      text-transform: uppercase;
+      letter-spacing: .08em;
+      color: var(--muted);
+      font-weight: 600;
+      margin: 0 0 1.1em;
+    }
+    .pubs ul { list-style: none; margin: 0; padding: 0; }
+    .pubs li { margin-bottom: 1.15em; font-size: 1rem; line-height: 1.4; }
+    .pubs .title { color: var(--ink); text-decoration: underline; text-decoration-color: var(--uline); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+    .pubs .title:hover { color: var(--muted); text-decoration-color: var(--muted); }
+    .pubs .meta { display: block; color: var(--muted); font-size: .9rem; margin-top: .2em; }
+    .pubs .meta strong { color: var(--ink); font-weight: 600; }
+
+    nav {
+      margin-top: 0;
+      font-size: 1rem;
+      color: var(--muted);
+    }
+    nav a {
+      color: var(--ink);
+      text-decoration: underline;
+      text-decoration-color: var(--uline);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 2px;
+    }
+    nav a:hover { color: var(--muted); text-decoration-color: var(--muted); }
+    .sep { padding: 0 .35em; }
+    .arrow { color: var(--muted); font-size: 0.8em; vertical-align: 1px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Avi Jakhmola</h1>
+    <p class="tagline">PhD candidate, Energy, Environment &amp; Systems · Chalmers University of Technology</p>
+
+    <p class="bio">
+      I study how technologies grow — how their use expands over time and across countries
+      as they mature. I build methods that measure this growth, distil the recurring
+      patterns behind it, and project how fast it is likely to evolve, focusing on the
+      low-carbon technologies at the heart of energy transitions.
+    </p>
+    <p class="bio" style="margin-bottom:.4em">Based in Gothenburg, Sweden.</p>
+
+    <nav>
+      <a href="CV-Jakhmola.pdf">CV</a><span class="sep">·</span><a href="https://scholar.google.com/citations?user=-iaZwEsAAAAJ">Google Scholar</a><span class="sep">·</span><a href="https://orcid.org/0000-0002-8242-1751">ORCID</a><span class="sep">·</span><a href="https://github.com/avijakhmola">GitHub<span class="arrow"> ↗</span></a><span class="sep">·</span><a href="mailto:jakhmola@chalmers.se">Email</a>
+    </nav>
+
+    <section class="pubs">
+      <h2>Selected publications</h2>
+      <ul>
+        <li>
+          <a class="title" href="https://doi.org/10.1016/j.joule.2026.102526">Rethinking S-curves for policy-driven energy technologies</a>
+          <span class="meta"><strong>A. Jakhmola</strong>, J. Jewell, V. Vinichenko, A. Cherp · <em>Joule</em>, 2026</span>
+        </li>
+        <li>
+          <a class="title" href="https://doi.org/10.1038/s41560-026-02021-w">Probabilistic projections of global wind and solar power growth based on historical national experience</a>
+          <span class="meta"><strong>A. Jakhmola</strong>, J. Jewell, V. Vinichenko, A. Cherp · <em>Nature Energy</em>, 2026</span>
+        </li>
+        <li>
+          <a class="title" href="https://doi.org/10.1038/s43017-026-00765-3">Policy-driven growth of technologies to accelerate climate action</a>
+          <span class="meta">J. Jewell, A. Cherp, … <strong>A. Jakhmola</strong>, V. Vinichenko · <em>Nature Reviews Earth &amp; Environment</em>, 2026</span>
+        </li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
